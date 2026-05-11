@@ -1,7 +1,7 @@
 package husom;
 
 import java.io.IOException;
-
+//generic types
 public class Other{
     private Object myObj;
     private Object[] eList;
